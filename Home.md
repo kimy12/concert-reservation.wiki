@@ -65,6 +65,13 @@
 </div>
 </details>
 
+- - -
+
+## erd
+
+![erd.png](https://github.com/kimy12/concert-reservation/blob/main/docs/images/erd.png)
+
+
 
 
 
